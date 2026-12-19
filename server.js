@@ -12,6 +12,10 @@ app.use(cors({
 
 app.use(express.json());
 
+app.get("/", (req, res) => {
+    res.send("BackendAI is running!");
+});
+
 app.post("/api/ask", async (req, res) => {
   try {
     const { question } = req.body;
@@ -66,4 +70,4 @@ const PORT = process.env.PORT || 5000;
 app.listen(PORT, "0.0.0.0", () => {
   console.log(`Backend running on port ${PORT}`);
 });
- 
+
