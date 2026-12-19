@@ -7,7 +7,7 @@ dotenv.config();
 const app = express();
 
 app.use(cors({
-  origin: process.env.FRONTEND_URL
+  origin: "https://frontend-tan-mu-w9ym5m5r37.vercel.app"
 }));
 
 app.use(express.json());
